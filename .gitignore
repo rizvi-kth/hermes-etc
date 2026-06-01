@@ -1,0 +1,8 @@
+*
+!skills/
+!skills/**
+!memories/
+!memories/**
+!.gitignore
+!config.yaml
+!SOUL.md
