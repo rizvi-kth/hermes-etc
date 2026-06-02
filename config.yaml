@@ -1,5 +1,5 @@
 model:
-  default: claude-opus-4.6
+  default: claude-opus-4.7
   provider: copilot-acp
   base_url: acp://copilot
   api_mode: chat_completions
@@ -427,7 +427,8 @@ approvals:
   cron_mode: deny
   mcp_reload_confirm: true
   destructive_slash_confirm: true
-command_allowlist: []
+command_allowlist:
+- pipe remote content to shell
 quick_commands: {}
 hooks: {}
 hooks_auto_accept: false
